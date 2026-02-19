@@ -8,14 +8,8 @@ View the website here: smartwatch-ui.netlify.app
 If you wish to run the project locally, follow these simple steps:
 
 Install Dependencies:
-
 Bash
 npm install
-Start Development Server:
-
-Bash
-npm run dev
-View Site: Open http://localhost:3000
 
 🛠️ Tech Stack
 1.Framework: Next.js (React)
